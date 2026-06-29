@@ -1,0 +1,23 @@
+# Python 字节码与虚拟环境
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# IDE 配置
+.idea/
+.vscode/
+
+# 操作系统杂项
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# 调试输出
+*.log
+debug_*.png
+
+# 模板图是项目资源，需要提交，不忽略
+!templates/
